@@ -1,5 +1,5 @@
-# Fase-5-Fundamentos-de-programacion-
-Respositorio para entrega de codigo de la fase 5
+#Fase-5-Fundamentos-de-programacion-
+#Respositorio para entrega de codigo de la fase 5
 
 def calcular_pedido(stock_actual, stock_minimo):
     if stock_actual < stock_minimo:
